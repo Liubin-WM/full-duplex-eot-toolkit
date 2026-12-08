@@ -1,0 +1,18 @@
+{
+  "session": {"id": "synthetic-session-1", "users": ["A", "B"]},
+  "online_events": [
+    {"event_id":"start-A","occurred_s":0,"confirmed_s":0,"available_s":0,"kind":"activity","active":[true,false]},
+    {"event_id":"offset-A","occurred_s":10,"confirmed_s":10.1,"available_s":10.1,"kind":"activity","active":[false,false]},
+    {"event_id":"quiet-10.3","occurred_s":10.3,"confirmed_s":10.3,"available_s":10.3,"kind":"activity","active":[false,false]},
+    {"event_id":"quiet-10.7","occurred_s":10.7,"confirmed_s":10.7,"available_s":10.7,"kind":"activity","active":[false,false]},
+    {"event_id":"resume-A","occurred_s":10.8,"confirmed_s":10.9,"available_s":10.95,"kind":"activity","active":[true,false]},
+    {"event_id":"offset-A-2","occurred_s":12,"confirmed_s":12.1,"available_s":12.1,"kind":"activity","active":[false,false]},
+    {"event_id":"start-B","occurred_s":12.4,"confirmed_s":12.5,"available_s":12.5,"kind":"activity","active":[false,true]},
+    {"event_id":"offset-B","occurred_s":14,"confirmed_s":14.1,"available_s":14.1,"kind":"activity","active":[false,false]},
+    {"event_id":"resume-B","occurred_s":15.2,"confirmed_s":15.3,"available_s":15.3,"kind":"activity","active":[false,true]},
+    {"event_id":"offset-B-tail","occurred_s":17,"confirmed_s":17.1,"available_s":17.1,"kind":"activity","active":[false,false]},
+    {"event_id":"end","occurred_s":18,"confirmed_s":18,"available_s":18,"kind":"eof","active":null}
+  ],
+  "prediction_times_s": [0,10.3,10.8,10.9,10.95,11,12.5,15.3,15.4,17.5,18],
+  "offline_gold_DO_NOT_PASS_TO_ENGINE": {"pause_A_final_s":0.8,"future_label":"Hold","purpose":"Synthetic labels for testing input isolation."}
+}

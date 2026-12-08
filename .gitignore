@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Local output
+.env
+.env.*
+output/
+*.log
+*.wav
+*.flac
+*.mp3
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+*.docx
+*.pdf
+*.tar
+*.zip
